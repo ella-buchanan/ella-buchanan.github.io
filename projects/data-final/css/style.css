@@ -3,6 +3,7 @@
 body {
     background-color: #181719;
     color: #181719;
+    padding-top: 90px;
 }
 
 p {
@@ -13,26 +14,14 @@ p {
 
 section {
     padding: 60px 0;
+    scroll-margin-top: 80px;
 }
 
 h1 {
+    font-family: "Anton", Arial, sans-serif;
     font-size: 85px;
     line-height: 1.1;
-    font-family: "Anton", arial, sans-serif;
     letter-spacing: 1px;
-}
-
-.chart h1 {
-    text-align: center;
-    padding: 20px 20px;
-    background-color: #ff8dc3;
-    border-radius: 10px;
-    line-height: 1;
-}
-
-.chart p {
-    text-align: center;
-    color: #c6f548;
 }
 
 h2 {
@@ -41,14 +30,46 @@ h2 {
     margin-bottom: 25px;
 }
 
+/* Navbar */
 
-.header {
+.navbar {
     background-color: #181719;
-    color: #f9f5ec;
-    padding: 80px 0;
+    padding: 20px 0;
+    border-bottom: 1px solid #c6f548;
 }
 
-.header h1 span {
+.navbar-brand {
+    font-family: "Anton", sans-serif;
+    color: #c6f548;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #f9f5ec;
+    text-decoration: none;
+}
+
+.nav-links a:last-child {
+    color: #c6f548;
+}
+
+.navbar a:hover {
+    color: #ff8dc3;
+}
+
+.header,
+.footer {
+    color: #f9f5ec;
+}
+
+.header h1 span,
+.chart p,
+.footer h2,
+.footer a {
     color: #c6f548;
 }
 
@@ -56,8 +77,14 @@ h2 {
     color: #ff8dc3;
 }
 
-.top {
+.top,
+.byline,
+.caption,
+.nav-links a {
     font-size: 14px;
+}
+
+.top {
     font-weight: bold;
     text-transform: uppercase;
     letter-spacing: 2px;
@@ -68,10 +95,10 @@ h2 {
     margin-top: 25px;
 }
 
-.byline {
-    font-size: 14px;
+.intro p:first-child {
+    font-size: 24px;
+    font-weight: bold;
 }
-
 
 .cream {
     background-color: #f9f5ec;
@@ -85,32 +112,33 @@ h2 {
     background-color: #ff8dc3;
 }
 
-.green {
+.green,
+.nostalgia-stat {
     background-color: #c6f548;
 }
 
-.intro,
-.story-copy {
-    font-family: Georgia, serif;
+.chart h2 {
+    text-align: center;
+    padding: 20px;
+    background-color: #ff8dc3;
+    border-radius: 10px;
+    line-height: 1;
 }
-.quote-block {
-        border-radius: 10px;
-        background-color: #bba3ff;
-    }
-.intro p:first-child {
-    font-size: 24px;
-    font-weight: bold;
+
+.chart p,
+.caption {
+    text-align: center;
 }
+
 .nostalgia-stat {
     margin-bottom: 30px;
-    background-color: #c6f548;
     border-radius: 10px;
+    padding: 25px;
 }
 
 .nostalgia-stat h3 {
-    font-family: "Oswald", sans-serif;
+    font-family: "Anton", sans-serif;
     font-size: 120px;
-    font-weight: bold;
     line-height: 1;
 }
 
@@ -118,36 +146,18 @@ h2 {
     margin: 10px 0;
 }
 
-.nostalgia-photo {
-    width: 100%;
-    max-width: 300px;
-    height: auto;
-}
-.tiktok-video {
-    max-width: 325px;
-    margin: 20px auto;
-}
-
-.tiktok-video iframe {
-    width: 100%;
-    aspect-ratio: 9 / 16;
-    border-radius: 15px;
-}
-
+img,
+.tiktok-video iframe,
 .spotify iframe {
     width: 100%;
-    aspect-ratio: 9 / 16;
-    border-radius: 15px;
-}
-
-.spotify {
-    margin: 20px 0;
 }
 
 img {
-    width: 100%;
-    height: auto;
     border-radius: 10px;
+}
+
+.nostalgia-photo {
+    max-width: 300px;
 }
 
 .scene img {
@@ -157,24 +167,58 @@ img {
 }
 
 .caption {
-    font-size: 14px;
     line-height: 1.4;
     margin-top: 10px;
-    text-align: center;
 }
 
+.tiktok-video {
+    max-width: 325px;
+    margin: 20px auto;
+}
+
+.tiktok-video iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 9 / 16;
+    border-radius: 15px;
+}
+
+.spotify {
+    margin: 20px 0;
+}
+
+
 .footer {
-    background-color: #181719;
-    color: #f9f5ec;
     padding: 40px 0;
 }
 
-.footer h2,
-.footer a {
-    color: #c6f548;
+
+@media (max-width: 991px) {
+    .pink img {
+        max-width: 200px;
+        display: block;
+        margin: 20px auto;
+    }
+
+    .nostalgia-stat {
+        max-width: 400px;
+        margin: 20px auto;
+    }
+
+    .nostalgia-stat h3 {
+        font-size: 90px;
+    }
 }
 
 @media (max-width: 767px) {
+    body {
+        padding-top: 130px;
+    }
+
+    section {
+        scroll-margin-top: 130px;
+    }
+
     h1 {
         font-size: 48px;
     }
@@ -188,26 +232,18 @@ img {
         padding: 40px 0;
     }
 
-    .record {
-        max-width: 250px;
+    .navbar .container {
+        justify-content: center;
+        gap: 15px;
     }
 
-}
-@media (max-width: 1000px) {
-      .pink .col-lg-6 {
-        order: -1;
-        width: 100%;
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
     }
 
-    .pink .col-lg-3 {
-        width: 50%;
-    }
-
-    .pink img {
-        width: 100%;
-        max-width: 200px;
-        height: auto;
-        display: block;
-        margin: 20px auto;
+    .nav-links a {
+        font-size: 12px;
     }
 }
