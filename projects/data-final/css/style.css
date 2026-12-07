@@ -1,45 +1,46 @@
-
 /* General Styling */
 
 body {
     background-color: #181719;
     color: #181719;
+}
+
+p {
+    font-family: "DM Sans", sans-serif;
     font-size: 18px;
     line-height: 1.7;
-    font-family: "DM Sans", arial, sans-serif;
 }
 
 section {
     padding: 60px 0;
 }
 
-
-/* Headings */
-
 h1 {
     font-size: 85px;
-    line-height: 1;
+    line-height: 1.1;
     font-family: "Anton", arial, sans-serif;
     letter-spacing: 1px;
 }
+
 .chart h1 {
     text-align: center;
-   padding: 20px 20px;
+    padding: 20px 20px;
     background-color: #ff8dc3;
     border-radius: 10px;
+    line-height: 1;
 }
+
 .chart p {
     text-align: center;
     color: #c6f548;
 }
+
 h2 {
     font-size: 42px;
     font-weight: bold;
     margin-bottom: 25px;
 }
 
-
-/* Header */
 
 .header {
     background-color: #181719;
@@ -72,8 +73,6 @@ h2 {
 }
 
 
-/* Section Colors */
-
 .cream {
     background-color: #f9f5ec;
 }
@@ -90,22 +89,40 @@ h2 {
     background-color: #c6f548;
 }
 
-
-
-
 .intro,
 .story-copy {
     font-family: Georgia, serif;
 }
-
+.quote-block {
+        border-radius: 10px;
+        background-color: #bba3ff;
+    }
 .intro p:first-child {
     font-size: 24px;
     font-weight: bold;
 }
+.nostalgia-stat {
+    margin-bottom: 30px;
+    background-color: #c6f548;
+    border-radius: 10px;
+}
 
+.nostalgia-stat h3 {
+    font-family: "Oswald", sans-serif;
+    font-size: 120px;
+    font-weight: bold;
+    line-height: 1;
+}
 
+.nostalgia-stat p {
+    margin: 10px 0;
+}
 
-
+.nostalgia-photo {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+}
 .tiktok-video {
     max-width: 325px;
     margin: 20px auto;
@@ -116,15 +133,16 @@ h2 {
     aspect-ratio: 9 / 16;
     border-radius: 15px;
 }
+
 .spotify iframe {
     width: 100%;
     aspect-ratio: 9 / 16;
     border-radius: 15px;
 }
+
 .spotify {
     margin: 20px 0;
 }
-
 
 img {
     width: 100%;
@@ -137,16 +155,13 @@ img {
     display: block;
     margin: 20px auto;
 }
+
 .caption {
     font-size: 14px;
     line-height: 1.4;
     margin-top: 10px;
     text-align: center;
 }
-
-
-
-/* Footer */
 
 .footer {
     background-color: #181719;
@@ -158,9 +173,6 @@ img {
 .footer a {
     color: #c6f548;
 }
-
-
-/* Mobile */
 
 @media (max-width: 767px) {
     h1 {
@@ -180,7 +192,22 @@ img {
         max-width: 250px;
     }
 
-    .quote-block {
-        margin-top: 20px;
+}
+@media (max-width: 1000px) {
+      .pink .col-lg-6 {
+        order: -1;
+        width: 100%;
+    }
+
+    .pink .col-lg-3 {
+        width: 50%;
+    }
+
+    .pink img {
+        width: 100%;
+        max-width: 200px;
+        height: auto;
+        display: block;
+        margin: 20px auto;
     }
 }
